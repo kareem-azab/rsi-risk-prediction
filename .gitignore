@@ -1,0 +1,15 @@
+# Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.npm-cache/
+frontend/.env.local
+
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.py[cod]
+
+# System files
+.DS_Store
+Thumbs.db
